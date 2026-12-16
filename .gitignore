@@ -1,5 +1,6 @@
 # Compilados y archivos locales
 *.apk
+!descargas/*.apk
 *.aab
 *.ap_
 *.dex

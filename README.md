@@ -10,15 +10,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dmg541380/teclado-cristal/releases/latest"><img src="https://img.shields.io/github/v/release/Dmg541380/teclado-cristal?label=versi%C3%B3n&logo=android&logoColor=white&color=3DDC84" alt="Última versión"></a>
+  <a href="https://github.com/Dmg541380/teclado-cristal/raw/main/descargas/TecladoCristal-3.0.apk"><img src="https://img.shields.io/badge/versi%C3%B3n-3.0-3DDC84?logo=android&logoColor=white" alt="Versión 3.0"></a>
   <img src="https://img.shields.io/badge/Android-10%2B-555" alt="Necesita Android 10 o más nuevo">
   <img src="https://img.shields.io/badge/internet-no%20usa-2ea44f" alt="No usa internet">
   <a href="LICENSE"><img src="https://img.shields.io/badge/licencia-MIT-blue" alt="Licencia MIT"></a>
-  <a href="https://github.com/Dmg541380/teclado-cristal/releases"><img src="https://img.shields.io/github/downloads/Dmg541380/teclado-cristal/total?label=descargas&color=8A2BE2" alt="Descargas"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dmg541380/teclado-cristal/releases/latest"><b>⬇ Descargar para Android (APK)</b></a>
+  <a href="https://github.com/Dmg541380/teclado-cristal/raw/main/descargas/TecladoCristal-3.0.apk"><b>⬇ Descargar para Android (APK)</b></a>
 </p>
 
 <p align="center">
@@ -50,7 +49,7 @@ La lista completa de cambios, versión por versión, está en [docs/HISTORIAL.md
 
 ## Descargar
 
-1. Abre la [última versión](https://github.com/Dmg541380/teclado-cristal/releases/latest) y baja el archivo `.apk`.
+1. Baja el [APK del Teclado Cristal 3.0](https://github.com/Dmg541380/teclado-cristal/raw/main/descargas/TecladoCristal-3.0.apk) (también está en la carpeta `descargas/`).
 2. Ábrelo en el teléfono y permite instalar apps de esta fuente.
 3. Abre **Aura Keyboard**, toca **Activar** y luego **Elegir teclado**.
 
