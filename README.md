@@ -4,13 +4,13 @@
 
 <p align="center">
   Teclado para Android con teclas de cristal que se iluminan y hacen una onda de luz al tocarlas,<br>
-  texto predictivo en español de Colombia y escritura deslizante. Hecho en Java, sin internet.
+  texto predictivo en español de Colombia y escritura deslizante. Hecho en Java. Lo que escribes nunca sale de tu teléfono.
 </p>
 
 <p align="center">
   <a href="https://github.com/Dmg541380/teclado-cristal/raw/main/descargas/TecladoCristal-3.0.apk"><img src="https://img.shields.io/badge/versi%C3%B3n-3.0-3DDC84?logo=android&logoColor=white" alt="Versión 3.0"></a>
   <img src="https://img.shields.io/badge/Android-10%2B-555" alt="Necesita Android 10 o más nuevo">
-  <img src="https://img.shields.io/badge/internet-no%20usa-2ea44f" alt="No usa internet">
+  <img src="https://img.shields.io/badge/privado-lo%20que%20escribes%20no%20sale-2ea44f" alt="Lo que escribes no sale de tu teléfono">
   <a href="LICENSE"><img src="https://img.shields.io/badge/licencia-MIT-blue" alt="Licencia MIT"></a>
 </p>
 
@@ -25,7 +25,7 @@
 </p>
 
 <p align="center"><sub><b>English:</b> Teclado Cristal (Aura Keyboard) is a free, open-source Android keyboard with glowing glass keys,
-Colombian Spanish word prediction and glide typing. It never connects to the internet. The app is in Spanish.</sub></p>
+Colombian Spanish word prediction and glide typing. It only goes online from its settings screen to check for new versions, never while you type, and nothing you type ever leaves your phone. The app is in Spanish.</sub></p>
 
 <p align="center">Si te gusta, dale una estrella (<b>Star</b>, arriba a la derecha): así GitHub se lo muestra a más gente.</p>
 
@@ -41,7 +41,7 @@ Colombian Spanish word prediction and glide typing. It never connects to the int
 - **Portapapeles con historial:** lo que no fijas se borra solo después de 1 hora; lo copiado en contraseñas no se guarda.
 - **Gestos:** cursor con la barra espaciadora, borrar palabras deslizando desde ⌫, tildes y ñ manteniendo una tecla.
 - **Ajustes cortos:** lo básico a la vista y lo demás en **Avanzado**. Control del consumo de memoria (Normal, Ahorro, Mínimo).
-- **Privado:** no pide permiso de internet; todo lo que aprende se queda en tu teléfono.
+- **Privado:** solo se conecta desde Ajustes para ver si hay una versión nueva, nunca mientras escribes. No envía nada de lo que escribes, y todo lo que aprende se queda en tu teléfono.
 
 La lista completa de cambios, versión por versión, está en [docs/HISTORIAL.md](docs/HISTORIAL.md).
 
