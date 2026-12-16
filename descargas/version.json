@@ -1,8 +1,8 @@
 {
   "android": {
-    "versionCode": 13,
-    "versionName": "3.0",
+    "versionCode": 14,
+    "versionName": "3.1",
     "url": "https://github.com/Dmg541380/teclado-cristal",
-    "notas": "Teclado Cristal 3.0"
+    "notas": "Más estable y con menos consumo, y ahora te avisa desde Ajustes cuando hay versión nueva."
   }
 }
