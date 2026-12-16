@@ -1,0 +1,27 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.cristal.teclado'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.cristal.teclado'
+        minSdk 29
+        targetSdk 34
+        versionCode 13
+        versionName '3.0'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}

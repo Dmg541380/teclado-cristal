@@ -1,0 +1,22 @@
+# Compilados y archivos locales
+*.apk
+*.aab
+*.ap_
+*.dex
+build/
+app/build/
+.gradle/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.iml
+.idea/
+.DS_Store
+
+# Claves de firma: nunca al repositorio
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+google-services.json

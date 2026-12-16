@@ -1,0 +1,97 @@
+<p align="center">
+  <img src="docs/logo.png" alt="Logo de Teclado Cristal" width="140">
+</p>
+
+<h1 align="center">Teclado Cristal <sub>(Aura Keyboard)</sub></h1>
+
+<p align="center">
+  Teclado para Android con teclas de cristal que se iluminan y hacen una onda de luz al tocarlas,<br>
+  texto predictivo en español de Colombia y escritura deslizante. Hecho en Java, sin internet.
+</p>
+
+<p align="center">
+  <a href="https://github.com/Dmg541380/teclado-cristal/releases/latest"><img src="https://img.shields.io/github/v/release/Dmg541380/teclado-cristal?label=versi%C3%B3n&logo=android&logoColor=white&color=3DDC84" alt="Última versión"></a>
+  <img src="https://img.shields.io/badge/Android-10%2B-555" alt="Necesita Android 10 o más nuevo">
+  <img src="https://img.shields.io/badge/internet-no%20usa-2ea44f" alt="No usa internet">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licencia-MIT-blue" alt="Licencia MIT"></a>
+  <a href="https://github.com/Dmg541380/teclado-cristal/releases"><img src="https://img.shields.io/github/downloads/Dmg541380/teclado-cristal/total?label=descargas&color=8A2BE2" alt="Descargas"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Dmg541380/teclado-cristal/releases/latest"><b>⬇ Descargar para Android (APK)</b></a>
+</p>
+
+<p align="center">
+  <b>Diego García</b> · gratis y de código abierto ·
+  <a href="#donaciones">Donaciones</a> ·
+  también hice <a href="https://github.com/Dmg541380/dmg-sound">DMG Sound</a> y <a href="https://github.com/Dmg541380/aura-launcher">Aura Launcher</a>
+</p>
+
+<p align="center"><sub><b>English:</b> Teclado Cristal (Aura Keyboard) is a free, open-source Android keyboard with glowing glass keys,
+Colombian Spanish word prediction and glide typing. It never connects to the internet. The app is in Spanish.</sub></p>
+
+<p align="center">Si te gusta, dale una estrella (<b>Star</b>, arriba a la derecha): así GitHub se lo muestra a más gente.</p>
+
+---
+
+## Qué hace
+
+- **Teclas de cristal** que se iluminan, con 14 efectos combinables (onda, luz, neón, destello, gotas, chispas…) y 30 estilos listos. El estilo de fábrica es el vidrio tipo iOS.
+- **Texto predictivo en español de Colombia:** sugerencias de la siguiente palabra, vocabulario colombiano (parce, bacano, Nequi, cédula…), `#` y `$` a mano, accesos `+57` y `.com.co`.
+- **Corrector prudente:** solo corrige cuando está seguro y deja quietas las palabras raras bien escritas, los nombres y las marcas.
+- **Escritura deslizante:** desliza el dedo sobre las letras y suelta.
+- **Barra inteligente:** emojis, portapapeles, frases, corregir, traducir, deshacer, rehacer y más.
+- **Portapapeles con historial:** lo que no fijas se borra solo después de 1 hora; lo copiado en contraseñas no se guarda.
+- **Gestos:** cursor con la barra espaciadora, borrar palabras deslizando desde ⌫, tildes y ñ manteniendo una tecla.
+- **Ajustes cortos:** lo básico a la vista y lo demás en **Avanzado**. Control del consumo de memoria (Normal, Ahorro, Mínimo).
+- **Privado:** no pide permiso de internet; todo lo que aprende se queda en tu teléfono.
+
+La lista completa de cambios, versión por versión, está en [docs/HISTORIAL.md](docs/HISTORIAL.md).
+
+## Descargar
+
+1. Abre la [última versión](https://github.com/Dmg541380/teclado-cristal/releases/latest) y baja el archivo `.apk`.
+2. Ábrelo en el teléfono y permite instalar apps de esta fuente.
+3. Abre **Aura Keyboard**, toca **Activar** y luego **Elegir teclado**.
+
+Necesita Android 10 o más nuevo. Si ya tenías Teclado Cristal, se instala encima sin perder lo aprendido.
+
+## Compilar
+
+En el teléfono con **Code on the Go**:
+
+1. Descarga el código (**Code → Download ZIP**) y descomprímelo.
+2. En Code on the Go abre la carpeta que tiene `settings.gradle`.
+3. Espera a que Gradle sincronice (la primera vez necesita internet) y compila `app` (**assembleDebug** o **assembleRelease**).
+
+En un PC: `./gradlew assembleDebug`.
+
+Requisitos: compileSdk 34, minSdk 29, AGP 8.2.2, Gradle 8.2, Java 8. Sin librerías externas.
+
+## Estructura
+
+```
+app/src/main/java/com/cristal/teclado/
+  TecladoService.java     escritura, barra, portapapeles y frases
+  TecladoView.java        dibujo, efectos y gestos
+  Predictor.java          predicción, corrección y aprendizaje
+  AjustesActivity.java    ajustes
+  Estilo.java             temas y estilos listos
+app/src/main/assets/
+  palabras.txt            40.000 palabras más usadas
+  validas.txt             115.000 palabras válidas (para no corregir de más)
+  licencias/              licencias de las listas de palabras
+```
+
+## Créditos
+
+- `palabras.txt`: [FrequencyWords](https://github.com/hermitdave/FrequencyWords), de Hermit Dave. CC BY-SA 4.0.
+- `validas.txt`: derivada del diccionario es_wordlist del teclado LatinIME de Android (AOSP, Apache 2.0), tal como lo distribuye [FUTO Keyboard](https://github.com/futo-org/android-keyboard). Detalles en [assets/licencias](app/src/main/assets/licencias/LISTAS-DE-PALABRAS.md).
+
+## Donaciones
+
+El teclado es gratis. Si te sirve y quieres apoyar el proyecto, puedes dejar una propina con el botón **Sponsor** de arriba o desde la sección de [donaciones de DMG Sound](https://github.com/Dmg541380/dmg-sound#donaciones).
+
+## Licencia
+
+El código está bajo la [licencia MIT](LICENSE). Las listas de palabras conservan sus propias licencias (ver Créditos).
