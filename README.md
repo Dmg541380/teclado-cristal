@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dmg541380/teclado-cristal/raw/main/descargas/TecladoCristal-3.1.apk"><img src="https://img.shields.io/badge/Descargar%20APK-3.1-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Descargar el APK de Teclado Cristal 3.0" height="44"></a>
+  <a href="https://github.com/Dmg541380/teclado-cristal/raw/main/descargas/TecladoCristal-3.1.apk"><img src="https://img.shields.io/badge/Descargar%20APK-3.1-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Descargar el APK de Teclado Cristal 3.1" height="44"></a>
 </p>
 
 <p align="center">
