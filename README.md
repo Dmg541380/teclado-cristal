@@ -90,7 +90,13 @@ app/src/main/assets/
 
 ## Donaciones
 
-El teclado es gratis. Si te sirve y quieres apoyar el proyecto, puedes dejar una propina con el botón **Sponsor** de arriba o desde la sección de [donaciones de DMG Sound](https://github.com/Dmg541380/dmg-sound#donaciones).
+El teclado es gratis. Si te sirve y quieres apoyar el proyecto, puedes dejar una propina.
+
+Dona con **Nequi** o con cualquier banco por **Bre-B** escaneando este código:
+
+<img src="docs/nequi-qr.jpg" alt="Código QR de Nequi / Bre-B de Diego García" width="220">
+
+Gracias de corazón: cada aporte ayuda a seguir mejorando la app.
 
 ## Licencia
 

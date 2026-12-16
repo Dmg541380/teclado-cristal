@@ -1,5 +1,2 @@
-# Botón "Sponsor" de GitHub. Cuando tengas tu página de donaciones propia, cambia o agrega aquí:
-#   github: Dmg541380        (si activas GitHub Sponsors)
-#   ko_fi: TU_USUARIO        (si creas una página en ko-fi.com)
-#   custom: ["https://paypal.me/TU_USUARIO"]
-custom: ["https://github.com/Dmg541380/dmg-sound#donaciones"]
+# Botón "Sponsor" de GitHub: lleva a la sección de donaciones del README (QR de Nequi / Bre-B).
+custom: ["https://github.com/Dmg541380/teclado-cristal#donaciones"]
