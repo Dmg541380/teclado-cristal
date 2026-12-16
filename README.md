@@ -45,16 +45,12 @@ Colombian Spanish word prediction and glide typing. It never connects to the int
 
 La lista completa de cambios, versión por versión, está en [docs/HISTORIAL.md](docs/HISTORIAL.md).
 
-<!-- CAPTURAS: aquí van las capturas reales de la app cuando estén en docs/ (captura-1.jpg, captura-2.jpg…).
 ## Capturas
 
 <p align="center">
-  <img src="docs/captura-1.jpg" width="24%">
-  <img src="docs/captura-2.jpg" width="24%">
-  <img src="docs/captura-3.jpg" width="24%">
-  <img src="docs/captura-4.jpg" width="24%">
+  <img src="docs/captura-1.jpg" alt="Teclado Cristal abierto en la pantalla de Apariencia, con los estilos listos" width="30%">
+  <!-- más capturas: docs/captura-2.jpg, captura-3.jpg… -->
 </p>
--->
 
 ## Descargar
 
