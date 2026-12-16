@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="docs/logo.png" alt="Logo de Teclado Cristal" width="140">
+  <img src="docs/banner.png" alt="Teclado Cristal: teclado de cristal para Android con texto predictivo en español" width="100%">
 </p>
-
-<h1 align="center">Teclado Cristal <sub>(Aura Keyboard)</sub></h1>
 
 <p align="center">
   Teclado para Android con teclas de cristal que se iluminan y hacen una onda de luz al tocarlas,<br>
@@ -17,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dmg541380/teclado-cristal/raw/main/descargas/TecladoCristal-3.0.apk"><b>⬇ Descargar para Android (APK)</b></a>
+  <a href="https://github.com/Dmg541380/teclado-cristal/raw/main/descargas/TecladoCristal-3.0.apk"><img src="https://img.shields.io/badge/Descargar%20APK-3.0-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Descargar el APK de Teclado Cristal 3.0" height="44"></a>
 </p>
 
 <p align="center">
@@ -46,6 +44,17 @@ Colombian Spanish word prediction and glide typing. It never connects to the int
 - **Privado:** no pide permiso de internet; todo lo que aprende se queda en tu teléfono.
 
 La lista completa de cambios, versión por versión, está en [docs/HISTORIAL.md](docs/HISTORIAL.md).
+
+<!-- CAPTURAS: aquí van las capturas reales de la app cuando estén en docs/ (captura-1.jpg, captura-2.jpg…).
+## Capturas
+
+<p align="center">
+  <img src="docs/captura-1.jpg" width="24%">
+  <img src="docs/captura-2.jpg" width="24%">
+  <img src="docs/captura-3.jpg" width="24%">
+  <img src="docs/captura-4.jpg" width="24%">
+</p>
+-->
 
 ## Descargar
 
